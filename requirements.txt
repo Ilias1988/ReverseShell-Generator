@@ -1,2 +1,2 @@
-customtkinter
-pyperclip
+customtkinter>=6.0.0,<7
+pyperclip>=1.11.0,<2

@@ -191,3 +191,13 @@ Contributions are welcome! Feel free to:
 <p align="center">
   <b>Made with ❤️ for penetration testers</b>
 </p>
+
+## Dependency environment
+
+The maintained dependency set requires Python 3.11 or newer. Use a project-local environment so dependency updates remain isolated.
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+```
